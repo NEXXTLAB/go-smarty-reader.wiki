@@ -7,8 +7,8 @@ List containing all command-line arguments:
 * stderrthreshold: allows to adjust the console output of glog, see [here](https://svn.apache.org/repos/asf/incubator/mesos/trunk/third_party/glog-0.3.1/doc/glog.html?p=1197837) for more details
 
 Argument type and default value:
-* key: String, ""
-* device: String, ""
-* mqttBroker: String, "ssl://iot.eclipse.org:8883"
-* mqttTopicRoot: String, "nexxtlab/dev/smarty/go/"
-* mqttQos: Integer, 2
+* [key](https://github.com/NEXXTLAB/go-smarty-reader/blob/e9da7eceaa3cdea844bb29ddcb2721910005f258/cmd/util/CommonFlagParsing.go#L43): String, ""
+* [device](https://github.com/NEXXTLAB/go-smarty-reader/blob/e9da7eceaa3cdea844bb29ddcb2721910005f258/cmd/util/CommonFlagParsing.go#L44): String, ""
+* [mqttBroker](https://github.com/NEXXTLAB/go-smarty-reader/blob/e9da7eceaa3cdea844bb29ddcb2721910005f258/cmd/util/CommonFlagParsing.go#L46): String, "ssl://iot.eclipse.org:8883"
+* [mqttTopicRoot](https://github.com/NEXXTLAB/go-smarty-reader/blob/e9da7eceaa3cdea844bb29ddcb2721910005f258/cmd/util/CommonFlagParsing.go#L48): String, "nexxtlab/dev/smarty/go/"
+* [mqttQos](https://github.com/NEXXTLAB/go-smarty-reader/blob/e9da7eceaa3cdea844bb29ddcb2721910005f258/cmd/util/CommonFlagParsing.go#L50): Integer, 2
